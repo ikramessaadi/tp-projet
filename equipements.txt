@@ -1,0 +1,4 @@
+EQ001,Microscope,Optical,5,Good,2026-10-15
+EQ002,Beaker,Glassware,20,Good,2026-09-20
+EQ003,Electronic Balance,Measuring,4,Needs Repair,2026-11-05
+EQ004,Voltmeter,Electrical,6,Good,2026-11-10
