@@ -88,7 +88,7 @@ def display_category():
 
 def save_equipements():
    
-    with open("equipements.txt", "w", encoding="utf-8") as f:
+    with open("equipements.txt", "w") as f:
         for equipement in equipements:
             line = f"{equipement['equipment_id']},{equipement['name']},{equipement['category']},{equipement['quantity']},{equipement['condition']},{equipement['last_check']}\n"
             f.write(line)
