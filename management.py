@@ -36,7 +36,7 @@ def updat_equipement_quantity(equipement_id,quantity):
             
 def load_equipements():
     
-        with open("equipements.txt", "r", encoding="utf-8") as f:
+        with open("equipements.txt", "r") as f:
             lines = f.readlines()
 
         if len(lines) > 0:
